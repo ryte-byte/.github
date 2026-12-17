@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="RyteByte: we build the software your business is missing">
+<defs><radialGradient id="g" cx="82%" cy="35%" r="60%"><stop offset="0" stop-color="#f0eee6"/><stop offset="1" stop-color="#fbfaf6" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="300" rx="24" fill="#fbfaf6"/><rect width="1280" height="300" rx="24" fill="url(#g)"/>
+<rect x="72.0" y="64.0" width="32.0" height="32.0" rx="6.4" fill="#191a18" fill-opacity=".19"/>
+<rect x="110.4" y="64.0" width="32.0" height="32.0" rx="6.4" fill="#fa510c"/>
+<rect x="148.8" y="64.0" width="32.0" height="32.0" rx="6.4" fill="#191a18" fill-opacity=".19"/>
+<rect x="187.2" y="64.0" width="32.0" height="32.0" rx="6.4" fill="#fa510c"/>
+<rect x="72.0" y="105.6" width="32.0" height="32.0" rx="6.4" fill="#191a18" fill-opacity=".19"/>
+<rect x="110.4" y="105.6" width="32.0" height="32.0" rx="6.4" fill="#191a18" fill-opacity=".19"/>
+<rect x="148.8" y="105.6" width="32.0" height="32.0" rx="6.4" fill="#fa510c"/>
+<rect x="187.2" y="105.6" width="32.0" height="32.0" rx="6.4" fill="#191a18" fill-opacity=".19"/>
+<text x="247" y="135" font-family="'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="-4" fill="#141411">RyteByte</text>
+<text x="72" y="196" font-family="'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#141411">We build the software your business is missing.</text>
+<text x="72" y="236" font-family="'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#5f5f58">Apps, websites and business systems. Design approved before code.</text>
+<text x="72" y="268" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="15" letter-spacing="1.5" fill="#fa510c">01010010 = R   ·   ISLAMABAD &amp; RAWALPINDI</text>
+<rect x="798" y="51.0" width="92" height="92" rx="18" fill="#eeede8" stroke="#d9d7cd" stroke-width="1.5"/>
+<text x="844.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">R</text>
+<rect x="904" y="51.0" width="92" height="92" rx="18" fill="#fa510c" stroke="#fa510c" stroke-width="1.5"/>
+<text x="950.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#ffffff">Y</text>
+<rect x="1010" y="51.0" width="92" height="92" rx="18" fill="#eeede8" stroke="#d9d7cd" stroke-width="1.5"/>
+<text x="1056.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">T</text>
+<rect x="1116" y="51.0" width="92" height="92" rx="18" fill="#fa510c" stroke="#fa510c" stroke-width="1.5"/>
+<text x="1162.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#ffffff">E</text>
+<rect x="798" y="157.0" width="92" height="92" rx="18" fill="#eeede8" stroke="#d9d7cd" stroke-width="1.5"/>
+<text x="844.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">B</text>
+<rect x="904" y="157.0" width="92" height="92" rx="18" fill="#eeede8" stroke="#d9d7cd" stroke-width="1.5"/>
+<text x="950.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">Y</text>
+<rect x="1010" y="157.0" width="92" height="92" rx="18" fill="#fa510c" stroke="#fa510c" stroke-width="1.5"/>
+<text x="1056.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#ffffff">T</text>
+<rect x="1116" y="157.0" width="92" height="92" rx="18" fill="#eeede8" stroke="#d9d7cd" stroke-width="1.5"/>
+<text x="1162.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">E</text>
+</svg>
